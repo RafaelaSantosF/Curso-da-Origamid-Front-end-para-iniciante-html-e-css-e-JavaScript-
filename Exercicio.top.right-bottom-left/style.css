@@ -1,0 +1,46 @@
+h1 {
+   padding: 20px;
+   margin:  20px;
+   display: flex; 
+   align-items: center;
+   justify-content: center;
+   height: 25px;
+   font-family: Arial, Helvetica, sans-serif;
+   background-color:rgba(57, 97, 124, 0.616)
+}
+
+.caixa {
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    top: 30px; /*O top é positivo e a caixa desce*/
+    margin: 25px;
+    position: relative;
+}
+
+.caixa2 {
+    width: 100px;
+    height: 100px;
+    background-color: rgba(80, 112, 131, 0.726);
+    left: 50px; /*Para direita porque está positivo*/
+    margin: 50px;
+    position: relative;
+}
+
+.caixa3{
+    width: 100px;
+    height: 100px;
+    background-color: rgba(129, 32, 116, 0.582);
+    right: 40px;  /*Andar 40px para a esquerda */
+    margin: 50px;
+    position: relative;
+}
+
+.caixa4{
+    width: 100px;
+    height: 100px;
+    background-color: rgba(129, 32, 116, 0.582);
+    bottom: 20px;  /* o bottom vai sobe porque ele é positivo*/
+    margin: 50px;
+    position: relative;
+}

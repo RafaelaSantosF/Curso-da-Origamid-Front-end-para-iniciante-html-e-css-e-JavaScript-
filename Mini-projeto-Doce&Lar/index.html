@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doce & Lar</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header class="topo">
+        <h1>Doce & Lar</h1>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Sobre</a>
+            <a href="#cardapio">Cardápio</a>
+            <a href="#">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Sobre Nós</h2>
+        <p>Confeitaria feita com muito <strong>Amor e carinho</strong>  pensando em despertar o seu dia com <strong>Doce & Lar</strong>  para alegrar o seu dia ou da para alguém especial!</p>
+
+        <section id="cardapio" class="cardapio">
+            <h2>Cardápio</h2>
+            <div class="categorias">
+                <fieldset class="categoria">
+                    <legend>Bolos</legend>
+                    <label><input type="checkbox" name="item" value="Bolo de chocolate"> Bolo de chocolate</label>
+                    <label><input type="checkbox" name="item" value="Bolo de cenoura"> Bolo de cenoura</label>
+                    <label><input type="checkbox" name="item" value="Bolo de limão"> Bolo de limão</label>
+                </fieldset>
+
+                <fieldset class="categoria">
+                    <legend>Doces</legend>
+                    <label><input type="checkbox" name="item" value="Brigadeiro"> Brigadeiro</label>
+                    <label><input type="checkbox" name="item" value="Cupcake"> Cupcake</label>
+                    <label><input type="checkbox" name="item" value="Brownie"> Brownie</label>
+                </fieldset>
+
+                <fieldset class="categoria">
+                    <legend>Salgados</legend>
+                    <label><input type="checkbox" name="item" value="Pão de queijo"> Pão de queijo</label>
+                    <label><input type="checkbox" name="item" value="Empada"> Empada</label>
+                    <label><input type="checkbox" name="item" value="Salgado de presunto e queijo"> Salgado de presunto e queijo</label>
+                </fieldset>
+            </div>
+
+            <button id="resumir" type="button">Ver meu pedido</button>
+            <p id="resumo" aria-live="polite"></p>
+        </section>
+    </main>
+</body>
+</html>

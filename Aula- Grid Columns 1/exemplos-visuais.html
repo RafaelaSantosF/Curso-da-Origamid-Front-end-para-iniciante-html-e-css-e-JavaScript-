@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizando Grid Columns</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+            background: #fafafa;
+        }
+
+        h1 {
+            font-size: 24px;
+        }
+
+        h2 {
+            font-size: 18px;
+            margin: 40px 0 10px;
+            background: #222;
+            color: white;
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 4px;
+        }
+
+        p.explicacao {
+            font-size: 14px;
+            color: #555;
+            margin: 5px 0 15px;
+        }
+
+        .item {
+            background: #a8f;
+            color: #222;
+            padding: 20px;
+            border-radius: 4px;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        .item-destaque {
+            background: #70c1b3;
+        }
+
+        .item-laranja {
+            background: #f4a259;
+        }
+
+        .item-vermelho {
+            background: #ef476f;
+            color: white;
+        }
+
+        .grid-1col {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+        }
+
+        .grid-2col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .grid-assimetrico {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 10px;
+        }
+
+        .grid-fixo {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 10px;
+        }
+
+        .grid-sem-gap {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            margin-bottom: 10px;
+        }
+
+        .grid-titulo-todo {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .titulo-todo {
+            grid-column: 1 / -1;
+            background: #ffd166;
+        }
+
+        .grid-foto-col2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .col2 {
+            grid-column: 2;
+            background: #70c1b3;
+        }
+
+        .grid-justify {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .start { justify-self: start; background: #70c1b3; }
+        .end { justify-self: end; background: #f4a259; }
+        .center { justify-self: center; background: #a8f; }
+    </style>
+</head>
+<body>
+    <h1>Visualizando Grid Columns</h1>
+    <p>Abra este arquivo no navegador e compare cada bloco com o resumo do README.</p>
+
+    <h2>1. UMA coluna (1fr)</h2>
+    <p class="explicacao">grid-template-columns: 1fr — tudo empilhado em 1 coluna.</p>
+    <div class="grid-1col">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+    </div>
+
+    <h2>2. DUAS colunas iguais (1fr 1fr)</h2>
+    <p class="explicacao">grid-template-columns: 1fr 1fr — largura dividida igualmente. Ordem automática: 1 e 2 lado a lado, 3 e 4 embaixo.</p>
+    <div class="grid-2col">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item item-destaque">Item 3</div>
+        <div class="item item-destaque">Item 4</div>
+    </div>
+
+    <h2>3. Colunas ASSIMÉTRICAS (2fr 1fr)</h2>
+    <p class="explicacao">grid-template-columns: 2fr 1fr — a 1ª coluna é o DOBRO da 2ª (fica com 2/3 da largura).</p>
+    <div class="grid-assimetrico">
+        <div class="item">Item 1 — coluna grande</div>
+        <div class="item item-laranja">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item item-laranja">Item 4</div>
+    </div>
+
+    <h2>4. Coluna FIXA + flexível (200px 1fr)</h2>
+    <p class="explicacao">grid-template-columns: 200px 1fr — a 1ª sempre tem 200px, a 2ª estica no resto.</p>
+    <div class="grid-fixo">
+        <div class="item item-destaque">Item 1 — 200px</div>
+        <div class="item">Item 2 — estica</div>
+    </div>
+
+    <h2>5. Com gap vs. sem gap</h2>
+    <p class="explicacao">Comparação: o mesmo grid, com e sem espaço entre as células.</p>
+    <div class="grid-sem-gap">
+        <div class="item">sem gap</div>
+        <div class="item">sem gap</div>
+    </div>
+    <div class="grid-2col">
+        <div class="item item-destaque">com gap: 10px</div>
+        <div class="item item-destaque">com gap: 10px</div>
+    </div>
+
+    <h2>6. grid-column: 1 / -1 (título na linha toda)</h2>
+    <p class="explicacao">O primeiro item ocupa da coluna 1 até a última (-1), empurrando os outros para baixo.</p>
+    <div class="grid-titulo-todo">
+        <div class="item titulo-todo">Título da linha toda</div>
+        <div class="item">Item 2</div>
+        <div class="item item-laranja">Item 3</div>
+    </div>
+
+    <h2>7. grid-column: 2 (item colocado na coluna 2)</h2>
+    <p class="explicacao">O item verde é forçado para a coluna 2 — compara com o exemplo 2.</p>
+    <div class="grid-foto-col2">
+        <div class="item">Item 1 (auto)</div>
+        <div class="item col2">Item 2 — grid-column: 2</div>
+        <div class="item">Item 3 (auto)</div>
+    </div>
+
+    <h2>8. justify-self (alinhar o item dentro da célula)</h2>
+    <p class="explicacao">Os itens só têm o tamanho do conteúdo e se alinham: esquerda (start), direita (end), centro (center).</p>
+    <div class="grid-justify">
+        <div class="item start">start</div>
+        <div class="item end">end</div>
+        <div class="item center">center</div>
+        <div class="item start">start</div>
+    </div>
+</body>
+</html>

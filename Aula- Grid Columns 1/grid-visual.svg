@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="880" viewBox="0 0 880 880" font-family="Arial, sans-serif">
+  <rect width="880" height="880" fill="#fafafa"/>
+
+  <!-- Título -->
+  <text x="440" y="44" text-anchor="middle" font-size="26" font-weight="bold" fill="#222">GRID COLUMNS — visualização</text>
+  <text x="440" y="68" text-anchor="middle" font-size="13" fill="#666">Cada bloco mostra um conceito do README. Abra no navegador ou caderno!</text>
+
+  <!-- Números dos conceitos nas colunas -->
+  <text x="20" y="95" font-size="12" fill="#aaa">1</text>
+  <text x="460" y="95" font-size="12" fill="#aaa">2</text>
+  <text x="20" y="285" font-size="12" fill="#aaa">3</text>
+  <text x="460" y="285" font-size="12" fill="#aaa">4</text>
+  <text x="20" y="470" font-size="12" fill="#aaa">5</text>
+  <text x="460" y="470" font-size="12" fill="#aaa">6</text>
+  <text x="20" y="655" font-size="12" fill="#aaa">7</text>
+  <text x="460" y="655" font-size="12" fill="#aaa">8</text>
+
+  <!-- ============ 1. UMA coluna (1fr) ============ -->
+  <g>
+    <rect x="20" y="105" width="400" height="165" rx="8" fill="#fff" stroke="#ddd"/>
+    <text x="40" y="130" font-size="15" font-weight="bold" fill="#222">1. UMA coluna (1fr)</text>
+    <text x="40" y="148" font-size="11" fill="#666">grid-template-columns: 1fr — empilhado</text>
+    <rect x="40" y="162" width="360" height="26" rx="4" fill="#a8f"/>
+    <text x="220" y="180" text-anchor="middle" font-size="12" fill="#000">Item 1</text>
+    <rect x="40" y="196" width="360" height="26" rx="4" fill="#a8f"/>
+    <text x="220" y="214" text-anchor="middle" font-size="12" fill="#000">Item 2</text>
+    <rect x="40" y="230" width="360" height="26" rx="4" fill="#a8f"/>
+    <text x="220" y="248" text-anchor="middle" font-size="12" fill="#000">Item 3</text>
+  </g>
+
+  <!-- ============ 2. DUAS colunas (1fr 1fr) ============ -->
+  <g>
+    <rect x="460" y="105" width="400" height="165" rx="8" fill="#fff" stroke="#ddd"/>
+    <text x="480" y="130" font-size="15" font-weight="bold" fill="#222">2. DUAS colunas (1fr 1fr)</text>
+    <text x="480" y="148" font-size="11" fill="#666">largura dividida igualmente</text>
+    <rect x="480" y="162" width="175" height="26" rx="4" fill="#a8f"/>
+    <text x="567" y="180" text-anchor="middle" font-size="12" fill="#000">1</text>
+    <rect x="665" y="162" width="175" height="26" rx="4" fill="#a8f"/>
+    <text x="752" y="180" text-anchor="middle" font-size="12" fill="#000">2</text>
+    <rect x="480" y="196" width="175" height="26" rx="4" fill="#70c1b3"/>
+    <text x="567" y="214" text-anchor="middle" font-size="12" fill="#000">3</text>
+    <rect x="665" y="196" width="175" height="26" rx="4" fill="#70c1b3"/>
+    <text x="752" y="214" text-anchor="middle" font-size="12" fill="#000">4</text>
+  </g>
+
+  <!-- ============ 3. ASSIMÉTRICAS (2fr 1fr) ============ -->
+  <g>
+    <rect x="20" y="295" width="400" height="165" rx="8" fill="#fff" stroke="#ddd"/>
+    <text x="40" y="320" font-size="15" font-weight="bold" fill="#222">3. ASSIMÉTRICAS (2fr 1fr)</text>
+    <text x="40" y="338" font-size="11" fill="#666">a 1ª coluna tem o DOBRO da 2ª</text>
+    <rect x="40" y="352" width="240" height="26" rx="4" fill="#a8f"/>
+    <text x="160" y="370" text-anchor="middle" font-size="12" fill="#000">1 — coluna grande</text>
+    <rect x="290" y="352" width="110" height="26" rx="4" fill="#f4a259"/>
+    <text x="345" y="370" text-anchor="middle" font-size="11" fill="#000">2</text>
+    <rect x="40" y="386" width="240" height="26" rx="4" fill="#a8f"/>
+    <text x="160" y="404" text-anchor="middle" font-size="12" fill="#000">3</text>
+    <rect x="290" y="386" width="110" height="26" rx="4" fill="#f4a259"/>
+    <text x="345" y="404" text-anchor="middle" font-size="11" fill="#000">4</text>
+  </g>
+
+  <!-- ============ 4. FIXA + flexível (200px 1fr) ============ -->
+  <g>
+    <rect x="460" y="295" width="400" height="165" rx="8" fill="#fff" stroke="#ddd"/>
+    <text x="480" y="320" font-size="15" font-weight="bold" fill="#222">4. FIXA + flexível (200px 1fr)</text>
+    <text x="480" y="338" font-size="11" fill="#666">1ª sempre 200px, a 2ª estica no resto</text>
+    <rect x="480" y="352" width="120" height="60" rx="4" fill="#70c1b3"/>
+    <text x="540" y="385" text-anchor="middle" font-size="12" fill="#000">200px</text>
+    <rect x="610" y="352" width="230" height="60" rx="4" fill="#a8f"/>
+    <text x="725" y="385" text-anchor="middle" font-size="12" fill="#000">1fr (estica)</text>
+  </g>
+
+  <!-- ============ 5. GAP (com vs sem) ============ -->
+  <g>
+    <rect x="20" y="480" width="400" height="165" rx="8" fill="#fff" stroke="#ddd"/>
+    <text x="40" y="505" font-size="15" font-weight="bold" fill="#222">5. GAP (com vs sem espaço)</text>
+    <text x="40" y="523" font-size="11" fill="#666">gap: 10px cria espaço entre as células</text>
+    <rect x="40" y="540" width="175" height="22" rx="4" fill="#a8f"/>
+    <rect x="215" y="540" width="175" height="22" rx="4" fill="#a8f"/>
+    <text x="215" y="556" text-anchor="middle" font-size="11" fill="#666">sem gap</text>
+    <rect x="40" y="590" width="175" height="28" rx="4" fill="#70c1b3"/>
+    <rect x="225" y="590" width="175" height="28" rx="4" fill="#70c1b3"/>
+    <text x="215" y="609" text-anchor="middle" font-size="11" fill="#666">com gap (buraquinho)</text>
+  </g>
+
+  <!-- ============ 6. grid-column: 1 / -1 ============ -->
+  <g>
+    <rect x="460" y="480" width="400" height="165" rx="8" fill="#fff" stroke="#ddd"/>
+    <text x="480" y="505" font-size="15" font-weight="bold" fill="#222">6. Título na linha toda (1 / -1)</text>
+    <text x="480" y="523" font-size="11" fill="#666">grid-column: 1 / -1 — da 1ª até a última</text>
+    <rect x="480" y="540" width="360" height="26" rx="4" fill="#ffd166"/>
+    <text x="660" y="558" text-anchor="middle" font-size="12" fill="#000">Título — coluna 1 / -1</text>
+    <rect x="480" y="574" width="175" height="26" rx="4" fill="#a8f"/>
+    <text x="567" y="592" text-anchor="middle" font-size="12" fill="#000">Item 2</text>
+    <rect x="665" y="574" width="175" height="26" rx="4" fill="#a8f"/>
+    <text x="752" y="592" text-anchor="middle" font-size="12" fill="#000">Item 3</text>
+  </g>
+
+  <!-- ============ 7. grid-column: 2 ============ -->
+  <g>
+    <rect x="20" y="665" width="400" height="165" rx="8" fill="#fff" stroke="#ddd"/>
+    <text x="40" y="690" font-size="15" font-weight="bold" fill="#222">7. Item na coluna 2 (grid-column: 2)</text>
+    <text x="40" y="708" font-size="11" fill="#666">o item 2 é "empurrado" para a coluna 2</text>
+    <rect x="40" y="722" width="175" height="26" rx="4" fill="#a8f"/>
+    <text x="127" y="740" text-anchor="middle" font-size="11" fill="#000">1 (auto)</text>
+    <rect x="225" y="722" width="175" height="26" rx="4" fill="#70c1b3"/>
+    <text x="312" y="740" text-anchor="middle" font-size="11" fill="#000">2 → col 2</text>
+    <rect x="40" y="756" width="175" height="26" rx="4" fill="#a8f"/>
+    <text x="127" y="774" text-anchor="middle" font-size="11" fill="#000">3 (auto)</text>
+  </g>
+
+  <!-- ============ 8. justify-self ============ -->
+  <g>
+    <rect x="460" y="665" width="400" height="165" rx="8" fill="#fff" stroke="#ddd"/>
+    <text x="480" y="690" font-size="15" font-weight="bold" fill="#222">8. justify-self (alinhar na célula)</text>
+    <text x="480" y="708" font-size="11" fill="#666">esquerda, direita e centro</text>
+    <rect x="480" y="722" width="113" height="26" rx="4" fill="none" stroke="#999"/>
+    <rect x="486" y="730" width="30" height="10" rx="2" fill="#70c1b3"/>
+    <text x="536" y="738" font-size="10" fill="#666">start</text>
+    <rect x="593" y="722" width="113" height="26" rx="4" fill="none" stroke="#999"/>
+    <rect x="670" y="730" width="30" height="10" rx="2" fill="#f4a259"/>
+    <text x="649" y="738" font-size="10" fill="#666">end</text>
+    <rect x="706" y="722" width="113" height="26" rx="4" fill="none" stroke="#999"/>
+    <rect x="742" y="730" width="30" height="10" rx="2" fill="#a8f"/>
+    <text x="762" y="738" font-size="10" fill="#666">center</text>
+  </g>
+
+  <!-- Rodapé -->
+  <text x="440" y="860" text-anchor="middle" font-size="12" fill="#999">1fr = 1 fração do espaço disponível · classe (.nome) sempre vence tag (nome)</text>
+</svg>

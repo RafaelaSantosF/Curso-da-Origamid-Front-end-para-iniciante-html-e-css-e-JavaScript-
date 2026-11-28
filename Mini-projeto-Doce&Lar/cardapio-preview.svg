@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1060" viewBox="0 0 1200 1060">
+  <defs>
+    <clipPath id="arredondado" clipPathUnits="objectBoundingBox">
+      <rect x="0" y="0" width="1" height="1" rx="0.03" ry="0.03"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="1060" fill="#ffffff"/>
+
+  <rect width="1200" height="70" fill="aqua"/>
+  <text x="30" y="45" font-family="Arial" font-size="24" font-weight="bold" fill="#700606">Doce &amp; Lar</text>
+  <text x="880" y="44" font-family="Arial" font-size="14" fill="#000000">Início   Sobre   Cardápio   Contato</text>
+
+  <text x="30" y="115" font-family="Arial" font-size="20" font-weight="bold" fill="#700606">Sobre Nós</text>
+  <text x="30" y="145" font-family="Arial" font-size="13" fill="#222222">Confeitaria feita com muito Amor e carinho, pensando em alegrar o seu dia e de quem você gosta.</text>
+
+  <text x="30" y="205" font-family="Arial" font-size="22" font-weight="bold" fill="#700606">Cardápio</text>
+
+  <g transform="translate(30,230)">
+    <rect width="360" height="330" rx="8" fill="#ffffff" stroke="#cccccc" stroke-width="2"/>
+    <image href="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg/960px-Piece_of_chocolate_cake_on_a_white_plate_decorated_with_chocolate_sauce.jpg" x="14" y="14" width="332" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#arredondado)"/>
+    <text x="14" y="238" font-family="Arial" font-size="18" font-weight="bold" fill="#700606">Bolo de chocolate</text>
+    <text x="14" y="266" font-family="Arial" font-size="13" fill="#222222">Massa fofinha de cacau com cobertura</text>
+    <text x="14" y="288" font-family="Arial" font-size="13" fill="#222222">cremosa e finalizada com chocolate.</text>
+    <text x="14" y="316" font-family="Arial" font-size="12" fill="#700606">✓ Selecionado</text>
+  </g>
+
+  <g transform="translate(420,230)">
+    <rect width="360" height="330" rx="8" fill="#ffffff" stroke="#cccccc" stroke-width="2"/>
+    <image href="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Carrot_cake.jpg/960px-Carrot_cake.jpg" x="14" y="14" width="332" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#arredondado)"/>
+    <text x="14" y="238" font-family="Arial" font-size="18" font-weight="bold" fill="#700606">Bolo de cenoura</text>
+    <text x="14" y="266" font-family="Arial" font-size="13" fill="#222222">Massa de cenoura com especiarias e</text>
+    <text x="14" y="288" font-family="Arial" font-size="13" fill="#222222">cobertura branca de cream cheese.</text>
+  </g>
+
+  <g transform="translate(810,230)">
+    <rect width="360" height="330" rx="8" fill="#ffffff" stroke="#cccccc" stroke-width="2"/>
+    <image href="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Lemon_Cake.jpg/500px-Lemon_Cake.jpg" x="14" y="14" width="332" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#arredondado)"/>
+    <text x="14" y="238" font-family="Arial" font-size="18" font-weight="bold" fill="#700606">Bolo de limão</text>
+    <text x="14" y="266" font-family="Arial" font-size="13" fill="#222222">Massa leve de limão com glacê</text>
+    <text x="14" y="288" font-family="Arial" font-size="13" fill="#222222">e um toque de hortelã.</text>
+  </g>
+
+  <g transform="translate(30,590)">
+    <rect width="360" height="330" rx="8" fill="#ffffff" stroke="#cccccc" stroke-width="2"/>
+    <image href="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Brigadeiros.jpg/500px-Brigadeiros.jpg" x="14" y="14" width="332" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#arredondado)"/>
+    <text x="14" y="238" font-family="Arial" font-size="18" font-weight="bold" fill="#700606">Brigadeiro</text>
+    <text x="14" y="266" font-family="Arial" font-size="13" fill="#222222">Clássico brasileiro de chocolate,</text>
+    <text x="14" y="288" font-family="Arial" font-size="13" fill="#222222">com sprinkles e sabor caseiro.</text>
+  </g>
+
+  <g transform="translate(420,590)">
+    <rect width="360" height="330" rx="8" fill="#ffffff" stroke="#cccccc" stroke-width="2"/>
+    <image href="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Cupcake.jpeg/500px-Cupcake.jpeg" x="14" y="14" width="332" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#arredondado)"/>
+    <text x="14" y="238" font-family="Arial" font-size="18" font-weight="bold" fill="#700606">Cupcake</text>
+    <text x="14" y="266" font-family="Arial" font-size="13" fill="#222222">Mini bolo individual com creme</text>
+    <text x="14" y="288" font-family="Arial" font-size="13" fill="#222222">fofo e uma cereja por cima.</text>
+    <text x="14" y="316" font-family="Arial" font-size="12" fill="#700606">✓ Selecionado</text>
+  </g>
+
+  <g transform="translate(810,590)">
+    <rect width="360" height="330" rx="8" fill="#ffffff" stroke="#cccccc" stroke-width="2"/>
+    <image href="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Fresh_Baked_Brownies_%28Unsplash%29.jpg/960px-Fresh_Baked_Brownies_%28Unsplash%29.jpg" x="14" y="14" width="332" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#arredondado)"/>
+    <text x="14" y="238" font-family="Arial" font-size="18" font-weight="bold" fill="#700606">Brownie</text>
+    <text x="14" y="266" font-family="Arial" font-size="13" fill="#222222">Chocolate intenso, casca crocante</text>
+    <text x="14" y="288" font-family="Arial" font-size="13" fill="#222222">e miolo macio por dentro.</text>
+  </g>
+
+  <rect x="30" y="960" width="190" height="42" rx="4" fill="#700606"/>
+  <text x="125" y="986" text-anchor="middle" font-family="Arial" font-size="14" fill="#ffffff">Ver meu pedido</text>
+
+  <rect x="240" y="960" width="560" height="42" rx="4" fill="#f5f5f5" stroke="#dddddd"/>
+  <text x="256" y="986" font-family="Arial" font-size="14" fill="#000000">Seu pedido: Bolo de chocolate, Cupcake.</text>
+
+  <text x="30" y="1028" font-family="Arial" font-size="10" fill="#555555">Fotos: Wikimedia Commons — chocolate: Daria Yakovleva (CC0); cenoura: David Benbennick (CC BY-SA 3.0); limão: Tracy Hunter (CC BY 2.0).</text>
+  <text x="30" y="1046" font-family="Arial" font-size="10" fill="#555555">Brigadeiro: Rodrigogomesonetwo (CC BY-SA 4.0); cupcake: kjnopanda (CC BY-SA 3.0); brownie: Jade Wulfraat (CC0).</text>
+</svg>

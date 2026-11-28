@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exemplo 3 - Colunas assimétricas</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 40px;
+      background: #fafafa;
+    }
+
+    h1 {
+      font-size: 24px;
+    }
+
+    .grid-assimetrico {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+
+    .grid-fixo {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+
+    .grid-auto {
+      display: grid;
+      grid-template-columns: auto auto;
+      gap: 10px;
+      justify-content: start;
+    }
+
+    .item {
+      background: #70c1b3;
+      color: #222;
+      padding: 20px;
+      border-radius: 4px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .item-a {
+      background: #a8f;
+    }
+
+    .titulo-bloco {
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Exemplo 3 - Colunas assimétricas</h1>
+
+  <h2 class="titulo-bloco">Bloco A - 2fr 1fr</h2>
+  <div class="grid-assimetrico">
+    <div class="item item-a">Item 1</div>
+    <div class="item">Item 2</div>
+    <div class="item item-a">Item 3</div>
+    <div class="item">Item 4</div>
+  </div>
+
+  <h2 class="titulo-bloco">Bloco B - 200px 1fr</h2>
+  <div class="grid-fixo">
+    <div class="item item-a">Item 1</div>
+    <div class="item">Item 2</div>
+  </div>
+
+  <h2 class="titulo-bloco">Bloco C - auto auto</h2>
+  <div class="grid-auto">
+    <div class="item item-a">Um texto pequeno</div>
+    <div class="item">Um texto aqui que é bem mais comprido e faz a coluna crescer</div>
+  </div>
+</body>
+</html>

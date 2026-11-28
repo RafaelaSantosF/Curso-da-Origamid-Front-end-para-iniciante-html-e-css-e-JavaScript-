@@ -1,0 +1,140 @@
+/*
+=========================================
+ RESUMO — O QUE TREINAR (seu checklist)
+=========================================
+ 1. HTML: aspa fechada + ">" + </div> no lugar certo.
+ 2. CSS: toda propriedade termina com ";".
+ 3. Classe no HTML = classe no CSS (mesma grafia:
+    minúsculas, singular/plural iguais).
+ 4. "Em cima"  = display: flex + flex-direction: column.
+    "Ao lado"  = flex-direction: row  OU
+                 display: grid + grid-template-columns.
+ 5. Nao misture: se e grid use display: grid;
+    se e flex use display: flex.
+*/
+
+body {
+    font-family: Arial;
+    margin: 40px;
+    color: #222;
+}
+
+h1 { font-size: 28px; }
+h2 { font-size: 18px; margin-bottom: 4px; }
+h3, p { margin: 0; }
+
+.exercicio {
+    margin-top: 32px;
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    max-width: 420px;
+}
+
+.meta {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/* Caixa que faz o papel de "ícone" (só um quadrado colorido) */
+.icone {
+    display: block;
+    width: 24px;
+    height: 24px;
+    background: #a8a8ff;
+    border-radius: 4px;
+}
+
+/* Base do card (já pronta, não precisa mexer) */
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+
+/* ============================================================
+   DESAFIO 1 — ícone em cima (flex column)
+   Objetivo: ícone em cima; título e parágrafo embaixo, à esquerda.
+   Preencha as propriedades abaixo.
+   Dica: display, flex-direction, align-items e gap.
+   ============================================================ */
+.card-topo {
+    /* TODO */
+}
+
+
+/* ============================================================
+   DESAFIO 2 — ícone + título ao lado, parágrafo embaixo (grid)
+   Objetivo:
+     linha 1 = [ícone] [título]
+     linha 2 = [parágrafo ocupando a largura toda]
+   Preencha:
+     .card-lado    -> display, grid-template-columns, column-gap, row-gap
+     .card-lado p  -> grid-column: 1 / -1;
+   ============================================================ */
+.card-lado {
+    /* TODO */
+}
+
+.card-lado p {
+    /* TODO */
+}
+
+
+/* ============================================================
+   DESAFIO 3 — CAÇA-ERROS
+   Este bloco tem 3 erros. Ache e corrija para ficar igual ao
+   Desafio 2.
+   Dicas:
+     (1) o "display" está errado;
+     (2) falta um ";" no fim de uma linha;
+     (3) o nome de uma classe está escrito errado.
+   ============================================================ */
+.card-erros {
+    display: flex;
+    grid-template-columns: auto 1fr;
+    column-gap: 16px
+    row-gap: 8px;
+    align-items: start;
+}
+
+.card-erro p {
+    grid-column: 1 / -1;
+}
+
+
+/* ============================================================
+   GABARITO — só olhe DEPOIS de tentar!
+   ------------------------------------------------------------
+   .card-topo {
+       display: flex;
+       flex-direction: column;
+       align-items: flex-start;
+       gap: 8px;
+   }
+
+   .card-lado {
+       display: grid;
+       grid-template-columns: auto 1fr;
+       column-gap: 16px;
+       row-gap: 8px;
+       align-items: start;
+   }
+   .card-lado p {
+       grid-column: 1 / -1;
+   }
+
+   Desafio 3 (corrigido):
+   .card-erros {
+       display: grid;              (era flex)
+       grid-template-columns: auto 1fr;
+       column-gap: 16px;           (faltava ;)
+       row-gap: 8px;
+       align-items: start;
+   }
+   .card-erros p {                (era .card-erro)
+       grid-column: 1 / -1;
+   }
+   ============================================================ */
